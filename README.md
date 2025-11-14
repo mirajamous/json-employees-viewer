@@ -21,6 +21,7 @@ Each employee is displayed as a card containing:
 - Shortname  
 - Reknown description  
 - Biography text  
+
 ![preview Image](./images/preview.png)
 
 ---

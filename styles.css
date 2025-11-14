@@ -1,0 +1,96 @@
+body{
+  background-color:white;
+  margin:0;
+}
+.nav{
+
+ position: sticky;
+  top: 0;
+}
+ul{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #fff7e6;
+  
+    
+}
+
+li {
+  float: left;
+  font-size:20px;
+  
+}
+
+li a {
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.active {
+  background-color:#ffcc66;
+  color:black;
+  
+}
+
+.mira{
+   float: right;
+   font-family: 'Brush Script MT', cursive;  color: #ffcc66;
+}
+/************************  body ************************/
+h1{
+  text-align:center;
+  font-size:40px;
+  font-style:italic;
+  color:black;
+  text-shadow: 0 0 3px #ffcc66;
+}
+.container{
+  display :flex;
+  flex-wrap:wrap;
+  justify-content: center;
+}
+.userImage{
+  float:left;
+  padding-right:10px;
+  
+
+}
+.userImage img{
+  width:130px;
+  border-radius: 50%;
+}
+.containerItem{
+  width:400px;
+  border:2px solid #ffcc66;
+  border-radius:7px;
+  background-color:#fff7e6;  
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+   margin:20px 10px 20px 10px;
+   padding: 10px;
+   overflow: hidden;
+}
+.containerItem .shortName{
+  font-style:italic;
+}
+
+.containerItem .reknown{
+  font-style:italic;
+}
+.bio{
+  text-align: justify;
+}
+/********** footer ***********/
+.footer{
+  width:100%;
+  height:400px;
+  background-color:#404040;
+}
+
+
+   
+

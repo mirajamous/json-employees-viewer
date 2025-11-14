@@ -41,7 +41,7 @@ The script uses the Fetch API to retrieve JSON data:
 ```javascript
 fetch("https://gist.githubusercontent.com/planetoftheweb/.../data.json")
   .then(response => response.json())
-  .then(data => { /* create DOM elements */ });
+  .then(data => { /*  */ });
 ```
 
 Then it dynamically creates HTML elements using jQuery and appends them inside `.container`.
